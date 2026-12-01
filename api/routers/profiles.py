@@ -28,7 +28,7 @@ class CreateVoiceRequest(BaseModel):
 class VoiceModelRequest(BaseModel):
     voice_profile: dict
     voice_examples: List[dict]
-    model_used: Optional[str] = "claude-opus-4-6"
+    model_used: Optional[str] = "claude-opus-5-5"
 
 
 def _profiles_dir() -> Path:
