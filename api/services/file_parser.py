@@ -16,7 +16,7 @@ def extract_text(file_path: Path, content_type: str) -> str:
 
 
 def _extract_pdf(file_path: Path) -> str:
-    from PyPDF2 import PdfReader
+    from pypdf import PdfReader
 
     try:
         reader = PdfReader(str(file_path))
@@ -41,7 +41,7 @@ def _extract_pdf(file_path: Path) -> str:
 
 def extract_pdf_pages(file_path: Path) -> list[dict]:
     """Extract text from each page of a PDF, returning list of {page, text}."""
-    from PyPDF2 import PdfReader
+    from pypdf import PdfReader
 
     try:
         reader = PdfReader(str(file_path))
